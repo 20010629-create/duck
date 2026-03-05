@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Pong Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="scoreboard">
+    Player: <span id="playerScore">0</span> | Computer: <span id="computerScore">0</span>
+  </div>
+  <canvas id="pong" width="700" height="400"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
